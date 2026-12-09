@@ -1,0 +1,1 @@
+{"name":"tagball-guided-lesson","version":"4.0.0","private":true,"scripts":{"start":"node serve.cjs","test":"node tests/engine.cjs && node tests/roomba.cjs && node tests/app.cjs"}}
